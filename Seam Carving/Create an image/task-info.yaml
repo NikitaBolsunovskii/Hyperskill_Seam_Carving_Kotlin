@@ -1,0 +1,26 @@
+type: edu
+files:
+  - name: src/seamcarving/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/SeamCarvingTest.java
+    visible: true
+    learner_created: false
+  - name: test/out1.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: test/out2.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: test/out3.png
+    visible: true
+    is_binary: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/100/stages/550/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 05 Jan 2026 08:25:54 UTC"
+record: 1

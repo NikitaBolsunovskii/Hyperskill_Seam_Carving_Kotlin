@@ -1,0 +1,47 @@
+type: edu
+files:
+  - name: src/seamcarving/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/blue.png
+    visible: true
+    is_binary: true
+    learner_created: false
+  - name: test/SeamCarvingTest.java
+    visible: true
+    learner_created: false
+  - name: test/small.png
+    visible: true
+    is_binary: true
+    learner_created: false
+  - name: test/trees.png
+    visible: true
+    is_binary: true
+    learner_created: false
+  - name: test/out3.png
+    visible: true
+    learner_created: true
+  - name: test/out2.png
+    visible: true
+    learner_created: true
+  - name: test/out1.png
+    visible: true
+    learner_created: true
+  - name: test/blue-negative.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: test/trees-negative.png
+    visible: true
+    is_binary: true
+    learner_created: true
+  - name: test/small-negative.png
+    visible: true
+    is_binary: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/100/stages/551/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 05 Jan 2026 09:43:43 UTC"
+record: 2
